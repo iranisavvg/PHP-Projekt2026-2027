@@ -23,9 +23,9 @@ Doprinos: samostalna izrada strukture aplikacije, dizajna, baze podataka, javnog
 5. Baza podataka
 Projekt koristi relacijsku bazu `zeleni_kutak` sa skupom znakova `utf8mb4` radi ispravnog prikaza hrvatskih znakova.
 Uvoz baze:
-1. Otvorite phpMyAdmin (`http://localhost/phpmyadmin`).
-2. Izradite novu bazu podataka naziva `zeleni_kutak` (Collation: utf8mb4_unicode_ci).
-3. Otvorite karticu Import i uvezite datoteku `sql/zeleni_kutak.sql` (sadrži strukturu tablica i početne demonstracijske podatke).
+- Otvorite phpMyAdmin (`http://localhost/phpmyadmin`).
+- Izradite novu bazu podataka naziva `zeleni_kutak` (Collation: utf8mb4_unicode_ci).
+- Otvorite karticu Import i uvezite datoteku `sql/zeleni_kutak.sql` (sadrži strukturu tablica i početne demonstracijske podatke).
 
 Model baze (tablice i veze)
 - **`countries`** (`country_code` PK, `country_name`) — popis država za registraciju, kontakt i korisničke profile.
