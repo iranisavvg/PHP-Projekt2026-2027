@@ -14,11 +14,11 @@ Doprinos: samostalna izrada strukture aplikacije, dizajna, baze podataka, javnog
 - Frontend: HTML5, CSS3 (responzivni prikaz bez vanjskih okvira poput Bootstrapa), JavaScript (hamburger izbornik za mobilni prikaz)
 - Verzioniranje: Git i GitHub
 4. Instalacija
-1. Preuzmite repozitorij kao ZIP arhivu (Code → Download ZIP) i raspakirajte ga.
-2. Kopirajte mapu projekta u `C:\xampp\htdocs\zeleni-kutak\` (ili drugu web-mapu vašeg lokalnog poslužitelja).
-3. U XAMPP Control Panelu pokrenite Apache i MySQL.
-4. Uvezite bazu podataka prema uputama u sljedećem odjeljku.
-5. Otvorite aplikaciju u pregledniku na adresi:
+- Preuzmite repozitorij kao ZIP arhivu (Code → Download ZIP) i raspakirajte ga.
+- Kopirajte mapu projekta u `C:\xampp\htdocs\zeleni-kutak\` (ili drugu web-mapu vašeg lokalnog poslužitelja).
+- U XAMPP Control Panelu pokrenite Apache i MySQL.
+- Uvezite bazu podataka prema uputama u sljedećem odjeljku.
+- Otvorite aplikaciju u pregledniku na adresi:
    `http://localhost/zeleni-kutak/`
 5. Baza podataka
 Projekt koristi relacijsku bazu `zeleni_kutak` sa skupom znakova `utf8mb4` radi ispravnog prikaza hrvatskih znakova.
